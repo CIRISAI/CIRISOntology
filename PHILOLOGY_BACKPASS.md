@@ -851,3 +851,381 @@ the keys, and no number moves).
 17. A process line, not a claim: "a campaign on a channel walks Premises, Model, Facts,
     Confidence in that order; a Priorities or Manner defect is checked across every record,
     not within the channel's" — with the nine seam campaigns as its record. Mechanized: no.
+
+---
+
+# Backpass VI — the frame: the stance's words re-read against the walk (2026-11-30)
+
+*Prompted by the sibling programme's measured frame (CIRISAI/CIRISHolon, `origin/main` at `3e6c45a5`:
+`OBJECT.md` "The frame" and its end block; `conformance/baryo/overshoot1/CONST_TAU_WALK.md`,
+`conformance/omega/FRAME_JOIN1_RESULTS.md`, `conformance/omega/FRAME_SUMMARY.txt`,
+`conformance/unify/RUNNING1_RESULTS.md`, `conformance/crystal/VACUUM_GAP1_RESULTS.md`; the declarations
+`cosmos.frame`, `cosmos.frame_walk`, `cosmos.frame_join`). Holon took the universe as a walk on a grid
+and measured the first things that follow: the law of step order, the origin of matter, the horizon, the
+lightest neutrino, the meeting of three couplings. Backpass I read the stance against the square, II to V
+against the seam. This one reads it against the frame, and above all reads the word *frame*, which now
+means four things on one page. Every number below is taken from the records named; the etymologies were
+checked against Etymonline (and, for Weyl, the Einstein Papers and a history of gauge theory), and the
+ones that could not be confirmed are listed at the foot and dropped. `STABFID45_RESULTS.md` (n = 9 and
+n = 10 stabilizer fidelity, 729/4096 and 1/4) bears on none of the terms here and is not used. Verdicts as
+before: SHARPENED, SUPPORTED, AMEND, FALSE AS STATED; READING where the re-reading is this pass's and
+nothing measured carries it. Proposed edits at the foot, none applied.*
+
+## 0. The plain version
+
+**The universe, on Holon's measurement, advances one frame at a time, and every frame has two halves: a
+read and an evolve.** The read picks out one outcome from what could be seen; the evolve lets the thing
+travel, one cell at most, and turn back with some small chance each frame. Light is the thing that never
+turns back, one cell per frame. Mass is how often a thing turns back: a proton once in 1.3e19 frames, an
+electron once in 2.4e22.
+
+**A thing is a wave between reads and a particle at a read.** Both halves happen in every frame, so these
+are not two kinds of thing and not two moments of its history: they are what the two halves of a frame
+show. Read it slower than it travels and you see interference; read it faster and it is frozen where it
+is.
+
+**Matter and antimatter take the two orders of the halves.** One sector reads then evolves, the other
+evolves then reads. The two orders differ by exactly one amount: the change in how hard the read bites from
+one frame to the next, times how sensitive the outcome is to that bite. If the read does not change, the
+two orders agree to the last digit, and there is no matter left over. That law held in 12 of 12 test cells
+(worst error 5.3e-5), and on frames of fixed duration the difference fell as one over the frame count with
+a coefficient written down before the run and measured within 1 percent. Fed the observed excess, 6.1e-10,
+it puts the origin of matter at 1.25e16 to 1.85e16 GeV.
+
+**The record is what the reads have written.** The horizon of the universe is the page: it can hold
+π N² = 3.307e122 nats, one nat per cell of two Planck lengths. The share of the page the present horizon
+fills is (n/N)² = 0.685, which is also dark energy's share. The age is 8.075669e60 frames.
+
+**What the old stance's words do next to this.** *Frame* now has four meanings and needs a rule (§1).
+*Read* is the gathering half of the frame, not the interpreting one (§2). *Order* has five jobs and the
+stance must keep them apart (§3). *Audited in π* is a dead sentence and stays dead: the π in the horizon's
+capacity is the circle (§2). *Gauge* is the right word for exactly one thing, a freedom no read can tell
+apart, and the walk shows what that freedom costs (§6).
+
+| the old word | plain name proposed here | what it names |
+|---|---|---|
+| read (the half) | **read** (keep) | the half of a frame that picks out one outcome |
+| evolve (the half) | **travel** | the half of a frame in which the thing moves and may turn back |
+| step order | **look-first / travel-first** | which half comes first; matter takes one, antimatter the other |
+| the unit | **frame** (view plus the travel to the next) | one read and one travel |
+| gauge link | **handover** | the rule that hands a cell's unread phase across an edge to its neighbour |
+| the whole-number charge | **charge** (keep) | how many whole turns a phase takes across a handover; the root already says load |
+
+Names refused, with the reasons, as Backpass V did. For *evolve*: **change**, because the stance's eleven
+kinds are kinds of change and a half of a frame is not one of them; **act**, which suggests a choice;
+**turn**, a move in a game, and mass is the rate of turning back, so the word would say both; **tick**,
+which puts a clock outside the walk; **update**, which says a stored state is overwritten, and the walk
+overwrites nothing; **run**, which the campaigns already use for an experiment; **unfold**, which the
+engine uses for its three folds. For *handover*: **connection**, which stays the technical key but in plain
+reads as "attached"; **bond** and **sharing**, chemistry's and channel 6's; **field**, channel 1's
+(presence); **carry-over**, because *carrier* is a surface of the fit square; **twist**, because the water
+campaigns already have a twist family.
+
+## 1. Frame — one word, four jobs
+
+*Root.* Old English *framian* is "to profit, be helpful, avail", from *fram*, "forward, active, bold"; the
+noun was first "profit, advancement" (c. 1200) and the "structure made to a plan" sense came later.
+So a frame was first a going-forward and became a thing that holds. The walk uses both: a frame is a
+step forward, and it is what holds one picture.
+
+The page uses the word four ways, and they were never marked apart:
+
+| sense | where | what it is |
+|---|---|---|
+| **(a) a view** | `OBJECT.md` dictionary ("frame — a view"); `Core/FrameOrder`, `FrameAxis`, `FrameEntropy`; Record as "the 11+1's one frame-relation"; `kinds_are_frame_scalars` | a map from fine states to readings; frames are ordered by what they leave undetermined |
+| **(b) a reference frame** | `dm-foliation`: "the cosmic rest-frame" | a slicing of time in which a total is added up |
+| **(c) the page's reading** | `no-early-dark-energy`: "Our frame forbids that patch", "this frame", "the dark-balance frame" | the stance's own framing: the bundle of assumptions of a claim |
+| **(d) one step of the walk** | Holon: "a frame (one step)"; frame rate; 8.075669e60 frames of age | one read and one travel; the Planck time, 5.391247e-44 s |
+
+(a) and (d) meet, and that meeting is the finding. Sense (a) is what a read returns; the film word says the
+same, a picture held in a border; and a frame in the walk is one such picture and the travel to the next.
+So the ontology's frame is the *picture* and Holon's frame is *how long the picture is held and what happens
+before the next*. The ontology's own machinery then reads directly on the horizon: `FrameEntropy` counts the
+fine states a view leaves undetermined, the fibre, with no new structure, and the horizon is a view whose
+undetermined interior states number π N² nats at the final size. That is the textbook area law, a convergent
+finding with Bekenstein and Hawking and with Gibbons and Hawking, and here it is the same count under the
+page's own definition. READING for the identification; the number is the record's.
+
+The ontology also settled something Holon needs. `Core/FrameOrder` tested "frames are gauge choices"
+against "frames are ordered by what survives" and killed the first: readings in different frames need not
+agree (`repairable_not_frameInvariant`). The walk has a real gauge freedom, the unread phase (§6), and it is
+not a frame in sense (a): a frame is where readings may differ; a gauge freedom is where no reading does.
+**Verdict: SHARPENED, with an AMEND to prose.** (a) keeps the word, with one clause added: a frame is one
+view, and in the walk it is held for one step. (b) is renamed *rest frame* in plain text and is the cosmic-time slicing in which
+Holon's age is counted; (c) is renamed *reading* (§8, item 4). Plain rule for the stance: **"frame" alone
+means a view held for a step; anything else takes its qualifier.**
+
+*One tension with the grid, stated once.* `dm-foliation` wagers a preferred slicing for the dark sector. Holon's
+walk is a fixed cubic grid, which is a preferred slicing of everything, and the record's own estimate is
+that a fixed cubic Planck grid with interactions misses the Lorentz bounds (1e-11 to 1e-20) by eight orders
+or more, a one-loop estimate with the exact integrals written down and not yet evaluated
+(`OBJECT.md`, open item 2). The two uses of "preferred" are different claims, and the stance's kill for
+`dm-foliation` (no preferred-frame signal found or excluded) is not the walk's.
+
+## 2. Read, reader, record, written, ledger, audit
+
+**read.** Two roots, two jobs. Latin *legere* is "to gather, collect, pick out, choose" and, from that,
+"to read" (*lecture*, *legend*, "things to be read"). Old English *rǣdan* is "to advise, counsel", then
+"to interpret", and is kin to *riddle*: the sense of making out written signs is English's own, and the older
+sense survives in "to read someone a riddle". The engine's read is *legere*. In `Core/DephasingReader`
+a reader with diagonal `l` removes the coherence between two states if and only if its reading separates
+them, and it never moves populations: states the reader cannot tell apart stay together, which is to say the
+reader gathers states into fibres (`reader_preserves_iff_sameFibre`). The number a read returns is a
+*reading*, which is where *rǣdan* belongs: it is what a consumer makes of the gathering, and its budget is the
+consumer's. The page should hold the line: **a read gathers; a reading is what the consumer makes of it.**
+The frame makes the read one half of every step, with a measured rate κ: the walk runs at a reader rate of
+0.03 to 0.5 of the expansion rate, against 2.5e-5 from the Standard Model's tau Yukawa; the supersymmetric
+reader at tan β 50 gives 0.0358 and T* = 1.88e16 GeV. **Verdict: SHARPENED.**
+
+*One bridge, hedged once.* Greek *legein* and *logos* sit under the same PIE root *\*leg-*, "to gather"
+(Etymonline lists them together; the step to "speak" is a reconstruction). If that holds, the stance's founding
+word and its newest verb are one word: the Logos is what a reader gathers above the pair views. **LOGOS:
+SUPPORTED by root and by use**, with no change to its claim.
+
+**record.** Latin *recordari*, "to remember, call to mind", from *re-* (here "again, restoring") and *cor*,
+*cordis*, "heart": the heart as the seat of memory, so to record is to bring back to the heart something kept
+so it can be read again. The page now uses the word three ways, and they must be marked:
+
+| use | where | what it counts |
+|---|---|---|
+| **Record** (relation) | `eleven-plus-one`, `plus-one-is-one-bit` | whether the past can still be proven from what survives; one bit |
+| **record** (reader rule) | `Core/DephasingReader`, `View.reader_preserves_iff_sameFibre` | which coherences survive a read: those in one fibre of the reader |
+| **the Record** (the horizon's) | Holon `OBJECT.md` | how much has been written: capacity π N² = 3.307e122 nats |
+
+The three agree about what a record is: what a read leaves standing and cannot take back. Holon's "the Record is
+append-only: a read writes a frame that is not unwritten" is `FrameOrder`'s monotone model of Repairable (a bigger
+corpus loses no fact) with a size attached. The first use answers *whether*, the third *how much*, and a stance
+that says "the Record is one bit" in one paragraph and "the Record's capacity is 3.3e122 nats" in the next
+has to say which. **Verdict: SHARPENED, and AMEND to prose** (edit 23).
+
+**written, as arithmetic.** With N = 1.026028e61 cells (the horizon's final size, from H0 = 67.4 and
+Ω_Λ = 0.685) and n = 8.491895e60 (the horizon now):
+
+| quantity | value | how |
+|---|---|---|
+| capacity, the horizon's entropy | π N² = 3.307260e122 nats | area 4π N² cell-areas, divided by four |
+| the same, in cells of two Planck lengths | one nat per cell | area divided by (2 l_P)² = 4 l_P² |
+| written now, the present horizon | π n² = 2.265474e122 nats | the same count at n |
+| written share | (n/N)² = 0.685000 | = Ω_Λ, the Friedmann identity `Ω_Λ = (Λ/3)/H²` with `Λ/3 = 1/N²` and `H = 1/n` |
+| growth | n/N = tanh(3t/2N), 3t/2N = 1.1806 | `tanh 1.1806 = 0.82765`, the record's 0.8276 |
+| to 0.90, 0.99, 0.999 of N | 1.9946e60, 1.0028e61, 1.7918e61 frames | 3.41, 17.13, 30.61 Gyr from now |
+
+The identity is exact and is arithmetic, not a measurement of anything having written: the share written equals dark energy's share because the
+Friedmann equation says so. What the identity does not say is who writes. `precedent-is-bits` already carries
+that, with its two fired kills (Landauer pricing 3 to 5 orders short; waste heat past FIRAS by 8.8 orders), and
+nothing here pays them.
+
+**ledger.** A trap: *ledger* is not from *legere*. Etymonline has it, c. 1400, as "a book that lies permanently
+in some specified place", from *leggen*, "to lay", the same root as *lie* and *lay*. The ledger is the
+laid-down book; the read is the gathering; they must not be etymologized together. What the frame adds to the
+ledger is a place where it lies: the horizon, a count of cells on a boundary, which depends on the size N and on nothing written
+in it. That is the shape the stance already measured for gravity: it weighs everything and reads none of it
+(`gravity-charge`). **Verdict: SUPPORTED** (as a reading of the count, not a new test).
+
+**audit.** Latin *auditus*, "a hearing", from *audire*: official examination of accounts was first oral;
+the auditor is one who hears them. So an audit is a reading in the older sense, a hearing of what was
+gathered, and *audit* sits well beside *read*.
+
+**"audited in π".** The stance's sentence, in `CLAUDE.md` and `README.md`: the books are "written in e and
+audited in π (return)". Both claims are dead in `Stance.lean`: `e-upkeep` (killed 2026-07-22) and `pi-return`
+(killed 2026-07-23, 231 appearances of π in a formulary, third bin empty). The frame offers a place where π
+stands in an audit, so the arithmetic has to be done: π N² is the horizon's entropy, and its π is the area
+of a sphere, 4π N². That is the second bin of the dead census, "forced by continuous geometry alone". The circle is the horizon's shape; it is not a return.
+Likewise `n/N = tanh(3t/2N)` carries e only because it is the continuum solution of the Friedmann equation.
+Nothing in the frame revives either claim. What the frame does supply is the audit's unit: **nats on a
+boundary.** **Verdict: FALSE AS STATED**, and already dead; the prose in `CLAUDE.md` and `README.md` has not
+caught up (edit 25).
+
+## 3. Frame, cell, step, order, evolve
+
+**cell.** Latin *cella*, "small room, storeroom", from the root of *celare*, "to hide" (PIE *\*kel-*, "to
+cover, conceal"). A cell is a small room that hides what is in it, and the walk's cell is exactly that: what
+is in a cell is not known until a read gathers it. The names set aside: **site**, which the stance already uses
+for the document model's sites (`kinds-from-sites`) and which are not cells; **point**, which has no size;
+**pixel**, which is "picture element" (1969) and says the cell is made to be looked at, whereas the cell is
+looked at only when read; **atom of space**, which says uncuttable, and the cell is a count and its size is open. The cell is put in as
+exactly one Planck length. Whether it is one Planck length or two is Holon's open item 1 (entropy per boundary
+cell k, and the cell's length is 2√k Planck lengths: k = 1/4 gives one, k = 1 nat gives two), so the stance
+must not state the cell's size: it states that the capacity is π N² nats and that this does not depend on the
+cell's size, while the counts N and n do. **Verdict: SHARPENED.**
+
+**step, tick, moment, beat.** *Tick* puts a clock outside the thing; *beat* implies a regular external pulse;
+*moment* is Latin *momentum*, contracted from *movimentum*, "a movement", and so means a motion with some
+duration (it is the page's word for the time axis, "three things at three moments"), where the walk's unit is
+indivisible. *Step* is what the walk does, one cell per frame at most. **"Frame" stays the unit, "step" the act.**
+
+**order: five jobs, one word.** Latin *ordo* is "row, rank, series", and Etymonline gives its first sense as
+the threads laid across a loom, kin to *ordiri*, "to begin to weave"; *ordinare* "to arrange" and, later,
+"to command" are its children. The page's "order" now does five jobs and the stance must not let them
+blur:
+
+| job | where | the plain wording |
+|---|---|---|
+| sequence of the halves | the frame's step order (read-then-evolve, evolve-then-read) | **look-first, travel-first**; "step order" in two words |
+| arrangement | `valve`: "order flows only UP" | **order**, alone, means this |
+| the power of a correction | "first order in 1/n" | **first-order**, hyphenated, always with its variable |
+| a ranking of masses | "normal ordering" of the neutrinos | **normal ordering**, only in that phrase |
+| a command | none in the stance; refused | **order** is never a command here |
+
+The blur has already occurred once, in the Holon record's own sentence: "Wave and particle are the two orders of one walk" (`OBJECT.md`, "The
+frame", item 2). The two orders belong to matter and antimatter; wave and particle are the two *halves*. Said
+that way the sentence is true and the blur is gone (edit 27).
+
+**evolve.** Latin *evolvere* is "to unroll, especially a book", from *ex-* and *volvere*, "to roll"; the
+English sense of development is from the 1830s. The half of a frame that is not the read is an unrolling, and
+a Latin reader unrolled the scroll in order to read it, so the two halves are the two motions of one hand.
+For the general reader, **travel**: the thing goes, one cell at most, and may reverse. Names refused are in §0.
+**Verdict: SHARPENED.**
+
+**the law of step order, as the stance should state it.** The difference between read-then-evolve and
+evolve-then-read is the change in the read's strength from one frame to the next, times the yield's sensitivity to the read's rate
+(`c = d ln Tr / d ln κ`): 12 of 12 cells, worst error 5.3e-5; exactly zero where the read's strength does not
+change (`D = 0.0` at every rung of the uniform ladder); first order in 1/(frame count) on frames of fixed
+duration, order 1.00 to 1.02, coefficient `−∫ρ(z) z⁻² dz` predicted at −0.0983 and measured −0.0984. One decay
+feeds one sector, so the net per decay is half the earlier figure (0.500000). The stance has nothing like this
+claim, and `step-order` is proposed (edit 18).
+
+## 4. Matter, mass, antimatter; wave and particle
+
+**matter.** Latin *materia* is "stuff a thing is made from", also "the hard inner wood of a tree", timber, the
+trunk the rest grows from; Etymonline records the proposal (de Vaan, Watkins) that it comes from *mater*, "origin,
+source, mother", and the proposal is not settled. Either way the word means the stuff a thing is built from. On
+the frame, **matter is the sector that evolves then reads; antimatter is the sector that reads then evolves**
+(Holon: "lepton = ER gives matter"), and what is left over after the two orders have differed is the matter
+excess: 6.1e-10 puts n* at 5.56e4 to 2.55e4 frames per Hubble time, and T at 1.25e16 to 1.85e16 GeV. Which sector takes which order
+is put in, and which is called matter is the consumer's label (Holon reading D, p = 0.08). "The matter left
+over" therefore means the difference of the two orders, not a preference built into either sector; with the
+same order in both the net is exactly zero and swapping the orders flips the sign exactly. **Verdict: SHARPENED**
+for *matter*; **AMEND** for any stance sentence that treats matter and antimatter as two substances.
+
+**mass.** Latin *massa*, "a lump", probably from Greek *maza*, "barley cake, lump of dough", from *massein*,
+"to knead": the amount of stuff. The frame turns the word's grammar round. Mass is a *rate*:
+`m c² = ħ × rate`, the reversal rate of a wall per frame, a proton 7.685e-20 per frame (once in 1.3e19 frames), an electron once in 2.4e22, a 0.05 eV neutrino once in 2.4e29. A heavier thing is one that turns
+around more often, and light is a wall that never does. The walk fixes no mass: the counts are the known masses
+written as frames. **AMEND** in the plain field of `gravity-charge`, where gravity's charge is "stress-energy": on the
+frame gravity counts reversals per frame, and its strength is the choice of the cell (`G = c⁵ τ² / ħ` defines the Planck time). READING.
+
+**wave and particle.** Old English *wafian* is "to move to and fro"; the water noun came later and the Old
+English word for a billow was *yð*. Latin *particula* is the little part, a diminutive of *pars*. Neither word
+is a tense: tense places an event in time relative to the speaker, and both halves happen in every frame.
+The grammarian's word is **aspect**: a wave is the continuing aspect of the walk and a particle its completed one.
+So they are neither two things nor two moments of a thing's history; they are what the two halves of one frame
+show. Plain wording: *"A thing is a wave between reads and a particle at a read; which you see depends on whether it
+is read slower or faster than it travels."* This is the quantum Zeno crossover (Blanchet, Di Bari and Raffelt),
+reproduced by the second instrument in the leptogenesis model, and a convergent finding. **Verdict: SHARPENED.**
+
+## 5. Arrow, habit, rent, life, Logos
+
+**arrow.** (No etymology claimed; none confirmed.) The stance's `times-arrow` wager says the arrow is partly the
+ledger's lopsidedness: building needs contact, losing is free. The frame supplies a second, measured
+asymmetry that is not that one: two orders differ only when the read's strength changes between frames, and in a
+read that is constant, or at equilibrium, they agree to the last digit; and the Record is append-only, a read
+writes a frame that is not unwritten. The page's sentence "the past is what the books already say" is then the
+written horizon, 0.685 of it. Neither fact says why pattern is easy to lose; the stance's sentence is untouched.
+**Verdict: SHARPENED, no change of status.** The arrow now has a measured trigger (a read whose strength changes) and a
+direction (append-only), and the lopsidedness of the ledger is its own, separate bet.
+
+**habit.** Latin *habitus*, from *habere*, "to have, hold": what a thing has, a manner of being held. The walk
+gives habit its first unit: a proton's habit is a reversal once in 1.3e19 frames, and the oldest a habit of the
+universe can be is its age, 8.075669e60 frames. `law-as-habit` is a wager and stays one; the frame measures
+nothing about whether laws were learned. **Verdict: SHARPENED as vocabulary; wager UNTOUCHED.**
+
+**rent.** Latin *reddere*, "to give back", through Vulgar Latin *\*rendita* and Old French *rente*, "income": rent
+is what is *rendered back*, periodically, for the use of a thing. The clause is proved on a model with a per-step
+loss and a per-step payment; once the step is the frame, "per step" is "per frame" and the period is fixed at one
+Planck time. Holon measured no rent. It measured a read that removes coherence at a rate κ per frame, so keeping a wave coherent against a read means paying at a rate the reader sets, per frame; that is a re-reading of the theorem
+(`rent-or-death`), not a measurement. **Verdict: SUPPORTED as stated; SHARPENED in unit.**
+
+**life** (no frame fact bears) **UNTOUCHED.** **Logos**: see §2.
+
+## 6. Holon, whole, view, closure, phase, kind; unify, force, charge, link, gauge
+
+**whole, holon.** Old English *hāl*, "whole, unhurt, healthy", kin to *hale*, *heal* and *holy* (Etymonline, PIE
+*kailo-*). A closed view is exactly one that the step never hurts: `viewClosed_iff_never_splits` is "unsplit" in
+the old sense, and to pay rent is to heal. *Holon* is Koestler's coinage (1967, *The Ghost in the Machine*), from Greek *holos*, "whole",
+and the suffix *-on*, a part, as in *proton*: a thing that is both whole and part. The frame is the universe taken as one holon, with three declarations at three
+standings: `cosmos.frame` a wager, `cosmos.frame_walk` and `cosmos.frame_join` measured, in a two-sector
+leptogenesis model. The record this holon keeps of itself is the horizon: its whole is final-size N, and the
+record is written on its own boundary. **Verdict: SUPPORTED**, each way; `closure` untouched.
+
+**closure.** Latin *clausura*, "a closing", from *claudere*, "to shut". **phase.** Greek *phasis*, "appearance"
+(of the moon, a star), from *phainein*, "to show". The walker's unread phase is therefore, by the word's own root,
+an appearance that no read shows. **gauge.** Old North French *gauge*, "gauging rod", of unknown origin, whence
+"standard of measure"; Weyl's *Eichung* is calibration, and the railway's gauge was his comparison. A gauge freedom
+is a measuring rod's choice that no measurement should see. That is the one place the word is exact.
+
+**The walk's gauge freedom and the link.** A walker's unread phase forces a U(1) connection on the grid's edges and
+whole-number charges (kinematics only: no gauge group beyond U(1), no coupling, no left-only weak sector, no
+hypercharges). Re-read in the ontology's words: the unread phase is a fibre of every read at once, states no
+reading separates; the step must therefore not split that fibre cell by cell; the **handover** is what makes
+that so. That is `viewClosed_iff_never_splits` with the fibre made local. READING; no theorem is written.
+The word **charge** is Late Latin *carricare*, "to load a cart"; a charge is the load a walker puts on the handover
+and the whole number counts its whole turns. `FrameOrder`'s refusal still stands: *frame is not gauge.*
+
+**unify, force.** What the walk puts beside these: at superpartners 3 TeV and tan β 50, the electroweak pair
+meets at M_U = 1.0437e16 GeV, 1/α_U = 26.025, and 1/α₃ = 25.899 so that D = −0.127 (−0.49 %), against a staked band
+|D| ≤ 0.69; the scale is 0.84 of the epoch's lower edge, 1.25e16 GeV (MISS-SCALE-LOW). The meeting falls inside
+1.25e16 to 1.85e16 GeV for superpartners from 522 to 1724 GeV, with D from +0.28 to −0.04; D is zero near 1.6 TeV where M_U = 1.26e16.
+The Standard Model alone misses (crossings spread over a factor of 9000). The stance's "forced" means *entailed*
+("the law is FORCED") and Holon's "forced" for the link means the same; the frame's "the frame rate forces what is seen" is looser and means *constrains*. No stance sentence changes.
+The lattice vacuum's "massless" excess is a hidden mass (`VACUUM-GAP-1`: D = 0.084130 against 0.0845734 predicted,
+−0.52 %; the μ = −¼ chain at 1/√π to 0.19 % and 0.10 %; four stakes met, Dempsey–Klebanov–Pufu–Zan): the hidden mass is a reversal rate the spacing sets, and it vanishes as the cell shrinks.
+
+## 7. The terms
+
+| term | root | in the stance | the frame makes of it | verdict |
+|---|---|---|---|---|
+| **frame** | *framian*, to go forward, avail | a view (Core), a rest frame, "our frame" | a view held one step; four senses on one page | SHARPENED; AMEND prose |
+| **read** | *legere* gather / *rǣdan* interpret | the reader rule | the gathering half; reading is the consumer's | SHARPENED |
+| **reader** | | probe, rate | κ, 0.03 to 0.5 of the expansion rate | SHARPENED |
+| **record** | *re-cordari* | relation, 1 bit; reader rule | the horizon's page, π N² nats | SHARPENED; AMEND prose |
+| **written** | | share of the record | (n/N)² = 0.685 = Ω_Λ, an identity | SHARPENED |
+| **ledger** | *leggen*, to lay | the books | the book that lies on the horizon | SUPPORTED |
+| **audit** | *audire*, to hear | "audited in π" | nats on a boundary; the π is the circle | FALSE AS STATED (dead) |
+| **cell** | *cella*, hide | none | a small room: its contents hidden until read | SHARPENED |
+| **step / order** | *ordo*, loom threads | arrangement | five jobs; the two step orders | SHARPENED; AMEND prose |
+| **evolve** | *evolvere*, unroll | none | the travel half | SHARPENED |
+| **matter** | *materia* | the stuff | the sector that evolves then reads | SHARPENED |
+| **mass** | *massa*, lump | stress-energy | a reversal rate | AMEND |
+| **wave / particle** | *wafian*; *particula* | none | the two halves of one frame | SHARPENED |
+| **arrow** | | the ledger's lopsidedness | a changing read; an append-only record | SHARPENED |
+| **habit** | *habitus*, to have | law-as-habit | counted in frames; age 8.075669e60 | SHARPENED; wager UNTOUCHED |
+| **rent** | *reddere*, give back | per step | per frame, one Planck time | SUPPORTED |
+| **life** | | pays its own rent | nothing bears | UNTOUCHED |
+| **Logos** | *legein* | shared pattern | what a reader gathers | SUPPORTED |
+| **whole / holon** | *hāl*; *holos* + -on | closure | unhurt by the step; the horizon's own record | SUPPORTED |
+| **gauge / link** | *jauge*; *hlenkr* | one use | freedom no read sees; the handover | AMEND (scope) |
+| **charge** | *carricare*, to load | gravity's charge, stress-energy | a load; whole turns on the handover | SHARPENED |
+
+## 8. Stance sentences false or needing amendment
+
+1. **FALSE AS STATED**, `CLAUDE.md` and `README.md` (prose, and the page's summary if it reuses it): *"Wagered, each with its own separable kill: the books are written in **e** (upkeep: the curve that is its own rate of change) and audited in **π** (return) — a recognition, with the mathematics openly borrowed."* Both claims are dead in `Stance.lean`. Replacement: *"The books are written in nats on a boundary: the horizon's capacity is π N² = 3.307e122 nats, and π there is the area of a sphere, not a return. The earlier readings of e as upkeep and π as return were tested and died, and stay on the page as dead."*
+2. **AMEND**, `precedent-is-bits`, headline: *"dark matter the capacity, luminous matter the writer, dark energy the record."* On the frame the capacity is the horizon's entropy, π N², which counts boundary cells and not dark matter. Replacement headline: *"Precedent is physical bits, and the horizon may be the page: its capacity is π N² nats, and dark energy's share is the share of the page the present horizon fills."*
+3. **AMEND**, `dark-balance-intensive` and `dark-balance-extensive` (dependency, not a rewrite): both need dark energy to vary; the frame's is exactly constant, `Λ × cell area = 3/N²`, `ρ_Λ` = 1.134e-123 Planck units, and its share rises as (n/N)². The two programmes make opposite calls on DESI DR3's geometry-only reading, and the pages must say so.
+4. **AMEND**, `no-early-dark-energy`, `dm-foliation`: "our frame", "this frame", "the dark-balance frame" become *reading*; "rest-frame" becomes *rest frame* (§1).
+5. **AMEND**, `gravity-charge`, plain field: add the frame reading of mass (§4).
+
+## 9. What is not claimed, and the kills
+
+Not claimed: that the stance's ledger and Holon's horizon are one object; that the written share equals dark energy's share for any reason but the Friedmann equation; that the walk is the physics (the frame is measured in a toy; the cell is put in).
+
+- **K-VI-1** (the five jobs of *order*): a stance sentence in which the sense cannot be told from the wording (§3 table) after edit 27 is applied.
+- **K-VI-2** (*frame*): a sentence in which "frame" alone is ambiguous between a view held one step and any other sense.
+- **K-VI-3** (the capacity): a measured Λ that varies, w(z) ≠ −1 at 4σ on DESI DR3's geometry-only reading, which would make 3π/Λ not a fixed number.
+- **K-VI-4** (the order law): a cell with the read's strength constant between frames in which the two orders differ (`D ≠ 0`).
+- **K-VI-5** (the handover as closure): a derivation of the U(1) link on the walk that does not use the unread phase, or a gauge freedom of the walk that is not a fibre of every read.
+
+## Proposed `Stance.lean` edits — FOR REVIEW, none applied (research-first-then-stance)
+
+18. **NEW measured claim `step-order`.** Headline: *"Matter and antimatter are the two orders of one frame: the difference between read-then-evolve and evolve-then-read is the change in the read's strength between frames times the yield's sensitivity to the read."* Plain: the §0 paragraph, with 12 of 12 cells, worst error 5.3e-5, zero where the read does not change, first order in 1/(frame count) with the coefficient predicted at −0.0983 and measured −0.0984; the matter excess 6.1e-10 puts the origin of matter at 1.25e16 to 1.85e16 GeV, and which sector takes which order is put in. Status `measured`, basis `CIRISAI/CIRISHolon: conformance/baryo/overshoot1/CONST_TAU_WALK.md; conformance/omega/FRAME_JOIN1_RESULTS.md` (a two-sector leptogenesis model). Kill: K-VI-4.
+19. **NEW wager claim `horizon-record`.** Headline: *"The horizon is the page: its capacity is its entropy, π N² = 3.307e122 nats, and the share the present horizon fills is dark energy's share, 0.685."* Plain: the §2 table. Status `wager`. Kill: K-VI-3.
+20. **AMEND `precedent-is-bits`**: headline and plain as §8.2. Status unchanged (`wager`); kill legs unchanged and a fourth leg added: K-VI-3.
+21. **`times-arrow`**, confidence field: add that the order law gives the arrow a measured trigger (a read whose strength changes between frames; zero otherwise) and that the Record is append-only; status unchanged. Kill unchanged.
+22. **`law-as-habit`**, plain field: add the unit and the age (a proton's habit once in 1.3e19 frames; the universe 8.075669e60 frames old). Status and kill unchanged.
+23. **`eleven-plus-one` and `plus-one-is-one-bit`**, plain: add *"Record here is the question whether (one bit); the horizon's Record, how much, is a different quantity (π N² nats) and is the subject of `horizon-record`."* Kill: K-VI-1.
+24. **`gravity-charge`**, plain: add *"on the frame, mass is a reversal rate, and gravity counts it"* (status and kill unchanged).
+25. **CLAUDE.md and README.md** (not `Stance.lean`): replace the "written in e and audited in π" sentence as §8.1.
+26. **`closure`**, plain: add *"unsplit, in the old sense of whole: hāl, unhurt"* and the handover as the local form of the fibre rule. Status `proved`; kill unchanged; the handover is K-VI-5.
+27. **A process line, not a claim**: in prose, "frame" alone is a view held for a step; "order" alone is arrangement, and the step order is *look-first* or *travel-first*; "gauge" only for freedom no read can see. Mechanized: no. Kills: K-VI-1, K-VI-2.
+
+*Etymologies dropped, not confirmed:* *instant* (*instans*); *view* (*veue*); *tick*; *arrow*; *kind*; *receipt*; *force*; *unify*; German *lesen* as a cognate of *legere* (the sources say the "read" sense is a loan, and the root is a different PIE root); the *evolvere*-as-"to read" sense beyond Etymonline's "unroll, especially a book"; the claim that "audit" was first a *reading aloud* (the sources say *oral*). The Greek-Latin link *legein*-*legere* is kept with its hedge; *matter* from *mater* is kept as a proposal.
